@@ -1,7 +1,7 @@
 'use strict'
 
 const sort = require('..')
-const test = require('ava')
+const test = require('ava').default
 
 const desc = (a, b) => {
   if (a > b) {
